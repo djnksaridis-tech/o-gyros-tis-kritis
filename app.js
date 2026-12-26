@@ -74,7 +74,7 @@
     { id: "skepastes", key: "cSkep", img: "img/skepasti.jpg", render: function () { return cards(M.skepastes); } },
     { id: "portions", key: "cPort", img: "img/portion.jpg", render: portions, note: M.portionsNote },
     { id: "platters", key: "cPlat", img: "img/platter.jpg", render: function () { return cards(M.platters); }, note: M.plattersNote },
-    { id: "piece", key: "cPiece", render: function () { return list(M.byPiece); } },
+    { id: "piece", key: "cPiece", img: "img/piece.jpg", render: function () { return list(M.byPiece); } },
     { id: "salads", key: "cSal", render: function () { return cards(M.salads); } },
     { id: "sides", key: "cSide", render: function () { return list(M.starters); }, note: M.startersNote },
     { id: "drinks", key: "cDrink", render: function () { return list(M.drinks); } }
