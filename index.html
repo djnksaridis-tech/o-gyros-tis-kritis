@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ο Γύρος της Κρήτης · Gyros & grill on charcoal · Limassol</title>
+<meta name="description" content="Ο Γύρος της Κρήτης: γύρος, σουβλάκια και ποικιλίες στα κάρβουνα στην Κάτω Πολεμίδια, Λεμεσός. Παραγγελία μέσω Wolt, Foody, Bolt ή τηλεφωνικά 25 399 119.">
+<link rel="icon" href="img/logo-colour.svg" type="image/svg+xml">
+<meta property="og:title" content="Ο Γύρος της Κρήτης · O Gyros Tis Kritis">
+<meta property="og:description" content="Gyros, souvlaki and grill platters on charcoal in Kato Polemidia, Limassol.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Ο Γύρος της Κρήτης","alternateName":"O Gyros Tis Kritis",
+ "servesCuisine":["Greek","Cypriot","Gyros"],"telephone":"+357 25 399 119","email":"orsarkritorama@gmail.com",
+ "address":{"@type":"PostalAddress","streetAddress":"Melinas Merkouri 60","addressLocality":"Kato Polemidia, Limassol","postalCode":"4151","addressCountry":"CY"},
+ "sameAs":["https://www.instagram.com/o_gyros_tis_kritis/","https://www.facebook.com/ogyrostiskritis"],
+ "priceRange":"€"}
+</script>
+</head>
+<body>
+
+<header class="topbar" id="top">
+  <a class="brand" href="#top" aria-label="Ο Γύρος της Κρήτης">
+    <img src="img/logo-colour.svg" alt="" width="64" height="40">
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#menu" data-i18n="navMenu">Μενού</a>
+    <a href="#about" data-i18n="navAbout">Για εμάς</a>
+    <a href="#visit" data-i18n="navVisit">Βρείτε μας</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="0" aria-pressed="true">ΕΛ</button>
+    <button data-lang="1">EN</button>
+    <button data-lang="2">RU</button>
+  </div>
+  <a class="btn btn-red btn-sm" href="#order" data-i18n="order">Παραγγελία</a>
+</header>
+
+<section class="hero">
+  <img class="hero-img" src="img/hero.jpg" alt="" fetchpriority="high">
+  <div class="hero-shade"></div>
+  <div class="hero-text">
+    <img class="hero-logo" src="img/logo-white.svg" alt="Ο Γύρος της Κρήτης">
+    <p class="tagline" data-i18n="tagline">Όλα στα κάρβουνα</p>
+    <p class="hero-sub" data-i18n="heroSub">Γύρος, σουβλάκια, σεφταλιές και ποικιλίες στη σχάρα, στην Κάτω Πολεμίδια.</p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="#order" data-i18n="orderOnline">Παραγγείλτε online</a>
+      <a class="btn btn-ghost" href="tel:+35725399119"><span data-i18n="call">Τηλεφωνήστε</span> 25 399 119</a>
+    </div>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="wrap">
+    <h2 data-i18n="orderTitle">Παραγγελία με διανομή ή για το σπίτι</h2>
+    <p class="lead" data-i18n="orderLead">Παραγγείλτε από την εφαρμογή που προτιμάτε, ή πάρτε μας τηλέφωνο και περάστε να το πάρετε.</p>
+    <div class="platforms">
+      <a class="platform" href="https://wolt.com/en/cyp/limassol/restaurant/o-gyros-tis-kritis-lim" target="_blank" rel="noopener">
+        <span class="p-name wolt">Wolt</span><span class="p-go" data-i18n="orderOn">Παραγγελία →</span>
+      </a>
+      <a class="platform" href="https://www.foody.com.cy/delivery/lemesos/o-gyros-tis-kritis" target="_blank" rel="noopener">
+        <span class="p-name foody">foody</span><span class="p-go" data-i18n="orderOn">Παραγγελία →</span>
+      </a>
+      <div class="platform static">
+        <span class="p-name bolt">Bolt Food</span><span class="p-go small" data-i18n="boltHint">Αναζητήστε «Ο Γύρος της Κρήτης» στην εφαρμογή</span>
+      </div>
+      <a class="platform phone" href="tel:+35725399119">
+        <span class="p-name">25 399 119</span><span class="p-go" data-i18n="takeaway">Take away: τηλεφωνήστε →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <h2 data-i18n="menuTitle">Μενού</h2>
+    <p class="lead" data-i18n="menuLead">Όλα ψήνονται στα κάρβουνα. Οι ίδιες τιμές στο κατάστημα και στις εφαρμογές.</p>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div id="menu-body"></div>
+    <p class="fine"><span data-m="vat"></span> <span data-m="allergy"></span></p>
+  </div>
+</section>
+
+<section class="gallery" aria-label="Photos">
+  <img src="img/g1.jpg" alt="" loading="lazy">
+  <img src="img/g2.jpg" alt="" loading="lazy">
+  <img src="img/g3.jpg" alt="" loading="lazy">
+  <img src="img/g4.jpg" alt="" loading="lazy">
+  <img src="img/g5.jpg" alt="" loading="lazy">
+  <img src="img/g6.jpg" alt="" loading="lazy">
+</section>
+
+<section class="about" id="about">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="aboutTitle">Η γεύση της Κρήτης, στη Λεμεσό</h2>
+      <p data-i18n="about1">Στον Γύρο της Κρήτης όλα ψήνονται στα κάρβουνα: γύρος χοιρινός, κοτόπουλο και βοδινός, σουβλάκια, σεφταλιές, κεμπάπ και πανσέτα.</p>
+      <p data-i18n="about2">Διαλέξτε ελληνική πίτα με πατάτες μέσα, φουσκωτή κυπριακή πίτα, μερίδα με πατάτες ή μια μεγάλη ποικιλία για την παρέα.</p>
+    </div>
+    <ul class="facts">
+      <li><b data-i18n="f1a">Κάρβουνα</b><span data-i18n="f1b">σε κάθε κομμάτι κρέας</span></li>
+      <li><b data-i18n="f2a">3 πίτες</b><span data-i18n="f2b">ελληνική, κυπριακή, ενισχυμένη</span></li>
+      <li><b>4.3 ★</b><span data-i18n="f3b">στο Google Maps</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="visitTitle">Βρείτε μας</h2>
+      <dl class="info">
+        <dt data-i18n="address">Διεύθυνση</dt>
+        <dd data-i18n="addr">Μελίνας Μερκούρη 60, Κάτω Πολεμίδια, 4151 Λεμεσός</dd>
+        <dt data-i18n="phone">Τηλέφωνο</dt>
+        <dd><a href="tel:+35725399119">25 399 119</a></dd>
+        <dt data-i18n="days">Ημέρες</dt>
+        <dd data-i18n="daysTxt">Δευτέρα – Σάββατο · Κυριακή κλειστά</dd>
+        <dt>Email</dt>
+        <dd><a href="mailto:orsarkritorama@gmail.com">orsarkritorama@gmail.com</a></dd>
+      </dl>
+      <div class="hero-cta">
+        <a class="btn btn-green" href="https://maps.app.goo.gl/QZrSNUYEpQfLVUtL7" target="_blank" rel="noopener" data-i18n="directions">Οδηγίες στο Google Maps</a>
+      </div>
+    </div>
+    <div class="map">
+      <iframe title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=%CE%9F%20%CE%93%CF%8D%CF%81%CE%BF%CF%82%20%CF%84%CE%B7%CF%82%20%CE%9A%CF%81%CE%AE%CF%84%CE%B7%CF%82%2C%20Melinas%20Merkouri%2060%2C%204151%20Kato%20Polemidia&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap foot">
+    <img src="img/logo-white.svg" alt="Ο Γύρος της Κρήτης" width="120">
+    <div class="social">
+      <a href="https://www.instagram.com/o_gyros_tis_kritis/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/ogyrostiskritis" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://maps.app.goo.gl/QZrSNUYEpQfLVUtL7" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+    <p class="legal">© <span id="yr"></span> Orsar Kritorama Ltd · HE 308301 · VAT CY10308301F</p>
+  </div>
+</footer>
+
+<a class="float-order" href="#order" data-i18n="order">Παραγγελία</a>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
