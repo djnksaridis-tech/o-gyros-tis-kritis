@@ -722,7 +722,7 @@ window.MENU = {
     "Soft Drinks 330ml",
     "Газированные напитки 330 мл"
    ],
-   "price": 1.5,
+   "price": 1.7,
    "new": false
   },
   {
@@ -740,7 +740,7 @@ window.MENU = {
     "Juice 250ml",
     "Сок 250 мл"
    ],
-   "price": 1.9,
+   "price": 2.2,
    "new": false
   },
   {
@@ -758,7 +758,7 @@ window.MENU = {
     "Beer 500ml",
     "Пиво 500 мл"
    ],
-   "price": 2.5,
+   "price": 3.0,
    "new": false
   },
   {
